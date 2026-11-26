@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "cat-at-the-windowsill",
+ "version": 1,
+ "title": {
+  "tr": "Pencerenin Kedisi"
+ },
+ "moral": {
+  "tr": "Küçük bir iyilik, yeni bir dost getirir."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "grandmother",
+  "cat"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 245
+ },
+ "narration": {
+  "tr": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 5
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

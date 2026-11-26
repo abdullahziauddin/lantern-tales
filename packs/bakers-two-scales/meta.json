@@ -1,0 +1,47 @@
+{
+ "formatVersion": 1,
+ "id": "bakers-two-scales",
+ "version": 1,
+ "title": {
+  "tr": "Fırıncının Terazisi"
+ },
+ "moral": {
+  "tr": "Doğruyu nazikçe söylemek, herkese iyilik eder."
+ },
+ "ageBands": [
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "baker",
+  "grandmother"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 216
+ },
+ "narration": {
+  "tr": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 8
+  }
+ ]
+}

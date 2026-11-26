@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "tortoise-and-hare-together",
+ "version": 1,
+ "title": {
+  "en": "The Last Mile, Together"
+ },
+ "moral": {
+  "en": "Going together is better than going fast."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "tortoise",
+  "hare"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 162
+ },
+ "narration": {
+  "en": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 8
+  }
+ ]
+}

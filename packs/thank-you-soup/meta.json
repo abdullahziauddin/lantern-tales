@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "thank-you-soup",
+ "version": 1,
+ "title": {
+  "tr": "Eline Sağlık Çorbası"
+ },
+ "moral": {
+  "tr": "Şükretmek, sofradaki herkesi görmektir."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "grandmother",
+  "pet"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 210
+ },
+ "narration": {
+  "tr": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 7
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "formatVersion": 1,
+ "lang": "en",
+ "title": "The Cookie Crumbs",
+ "moral": "Telling the truth feels lighter than hiding it.",
+ "paragraphs": [
+  "Grandmother had baked a tray of oat cookies for the evening, and the whole house smelled of cinnamon. She set them on the table to cool, then went out to feed the hens. Steam curled up from the tray like little ribbons.",
+  "{name} looked at the cookies. They were golden and round and still a bit warm. {name} was not supposed to have one until after supper. But one little one would not matter, would it? Just looking made {name}'s mouth water.",
+  "So {name} took one. Then, because it tasted so good, {name} took a second. Crunch, crunch. They were the best cookies in the whole world. Nobody was watching, only a fly on the window.",
+  "Then {name} saw the crumbs. They were all down the front of the shirt and all over the floor. {pet} came sniffing and wagged a tail, happily licking the crumbs.",
+  "Grandmother came back in. She looked at the tray, and then she looked at the floor. \"Hm,\" she said. \"Two cookies are missing, and there are crumbs.\" She did not sound cross. Her eyes crinkled at the corners.",
+  "{name}'s tummy felt tight and heavy, like a stone. {name} thought about saying that {pet} had done it. But {pet} had only eaten crumbs. It would not be fair. It was a long, quiet moment.",
+  "\"It was me,\" {name} said in a small voice. \"I took two. I am sorry.\" And at once, the stone in the tummy melted, like butter in the sun.",
+  "Grandmother sat down and gave {name} a hug that smelled of cinnamon. \"Thank you for telling me,\" she said. \"That was harder than eating the cookies.\" Then she smiled. \"Now, let us bake more tomorrow, together.\"",
+  "That night, {name} fell asleep with a light tummy and a quiet heart, and {pet} curled up close by the bed, dreaming of crumbs. Goodnight. The moon peeked in through the curtain and smiled."
+ ],
+ "fallbacks": {
+  "pet": "the little dog"
+ }
+}

@@ -1,0 +1,1564 @@
+{
+ "formatVersion": 1,
+ "generatedAt": "2026-11-26T14:51:30Z",
+ "stories": [
+  {
+   "id": "bakers-two-scales",
+   "version": 1,
+   "title": {
+    "tr": "Fırıncının Terazisi"
+   },
+   "moral": {
+    "tr": "Doğruyu nazikçe söylemek, herkese iyilik eder."
+   },
+   "ageBands": [
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 216
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "ba6a4af79838e39ef1fae2463632e2101ad6b55e1dc1419055bb2a37aa4ca57d",
+      "bytes": 638
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "bbd15c9bc4378bee1353b39be2ee0843125330e31f1a7d6586dd1da1c2547d9e",
+      "bytes": 19758
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "72e0529f11f0c3e5a5bec478b6ba75da77538114775395fed5c33ae54f61ac65",
+      "bytes": 17192
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "15715faca5aea10ecebe5b1a02e57e228a46f3ed0d7709df6bb644df7fee5c6c",
+      "bytes": 19680
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "ec0e2589abcf012f121a8f421b21a5d1e66685563d235bf70df6bfa93840642c",
+      "bytes": 17340
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "3a964c88bd009ff7dce64b800bba49fa2b0bfefc9e3748b1902fba36e9dda8aa",
+      "bytes": 3665
+     }
+    ]
+   }
+  },
+  {
+   "id": "cat-at-the-windowsill",
+   "version": 1,
+   "title": {
+    "tr": "Pencerenin Kedisi"
+   },
+   "moral": {
+    "tr": "Küçük bir iyilik, yeni bir dost getirir."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 245
+   },
+   "narration": {
+    "tr": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "2cce460c91282af251f9687f89c043ab75424f7812cfbd7be89dbf2e8c136b26",
+      "bytes": 638
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "9ea026bdf7a9aeacfa783228820a1b22d91cd4254d60e9236c2f42f1f0aaf6e2",
+      "bytes": 17452
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "4f1402f6ddb224b7865e969c0a59e04f16dd3e24f220e71953cac4923aaac0fc",
+      "bytes": 17232
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "5b55cbf3cb884fba54c64e2fdf7dc23b6a0c4f443c801fb52fc7fab963f89ca3",
+      "bytes": 17104
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "806c475005641a3e985df913deb9212310903e77e99d13e3c98db62795fdbe43",
+      "bytes": 17402
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "d5879c99bab2fccd5287d668cadcb7522347e98540544150c9bb58acfd54d8b4",
+      "bytes": 2506
+     },
+     {
+      "path": "tr/timings.json",
+      "sha256": "47f47673cb0ffbfec0efacbedc0e89f671c6e3730d58eb93519a740ef4466b41",
+      "bytes": 5181
+     },
+     {
+      "path": "tr/narration.mp3",
+      "sha256": "2b70f19a963aa60a9580ac80b4aa33cf009a15f759b36fcd6257300764e27b07",
+      "bytes": 1961525
+     }
+    ]
+   }
+  },
+  {
+   "id": "dry-bread-for-the-birds",
+   "version": 1,
+   "title": {
+    "tr": "Kuru Ekmek"
+   },
+   "moral": {
+    "tr": "Ekmek israf edilmez; her kırıntının bir yeri vardır."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 257
+   },
+   "narration": {
+    "tr": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "011ab6073ccde21d88e666a686527da8863d5be9a9a83d0d5af8c4c10c62a711",
+      "bytes": 647
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "56276b1882f4d87032a33542ddb0eaec246738ed82ebc8a400a0b95812c16fc7",
+      "bytes": 19782
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "9da740b76bee99a0a68db7d169d336ced4581d1c9c48cfc4c1c1a9a813794a1f",
+      "bytes": 16946
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "cd25d32a48ee2792d256b857fec9ea9bfe8f17117d663e3950b55f60b5b00ecf",
+      "bytes": 17630
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "c514687c40be33b2b65be199d232055cabee23431733060d9e3a658f21ab3bb3",
+      "bytes": 17508
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "31ec9389572684004ea5eb95b17937875520dc2bc4ce1d9bb997d3a4b448e303",
+      "bytes": 2746
+     },
+     {
+      "path": "tr/timings.json",
+      "sha256": "ae1313d2196f582e467621a65aea13533522fccc4533e134d6a5d4297af75056",
+      "bytes": 5261
+     },
+     {
+      "path": "tr/narration.mp3",
+      "sha256": "5a761dba3932eb7d3112879ee419d03678ac1a47137a0af4e32ec81c9ab3863f",
+      "bytes": 2055357
+     }
+    ]
+   }
+  },
+  {
+   "id": "ferry-and-the-simit",
+   "version": 1,
+   "title": {
+    "tr": "Vapurda Simit"
+   },
+   "moral": {
+    "tr": "Sırasını beklemek ve yer vermek, kalpleri ısıtır."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 212
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "4c186d67fb9d05b1ce05977198f79819ae924fd19b4aaae9e3041c75132e6818",
+      "bytes": 652
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "d178c41e1e5fba74abda7cdfcbd0fc9836eba38a79a23149ce0fea3c74046714",
+      "bytes": 22142
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "c32879f2a2f4fbb5b55f3a111fb4f1923214bb0897152b6f4af1d2642c5b4034",
+      "bytes": 19210
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "416b7e35a49b209613649ea0df2a8d073de8cbe7ff57d85889e973451e0ee19b",
+      "bytes": 17726
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "91b6a82d3d3abe2239a6d25870ed2d926f12fa713c0ee8363268203080c63add",
+      "bytes": 17328
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "e29f24ae4e64f1377b59c6215611691c89ca3098ff3e8ed27293a53419651085",
+      "bytes": 3717
+     }
+    ]
+   }
+  },
+  {
+   "id": "fig-tree-over-the-wall",
+   "version": 1,
+   "title": {
+    "tr": "Duvarın Üstündeki İncir"
+   },
+   "moral": {
+    "tr": "Paylaşılan incir daha tatlı olur."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 271
+   },
+   "narration": {
+    "tr": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "d9d016098e003dca734cd7cff0900d6847a190f39abef1c63bf02301e0600c81",
+      "bytes": 640
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "bc2e082f7be3a3fe8b856f91bcf557ae54668264def6e51a4fb425a1ee711faa",
+      "bytes": 16360
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "e0cc41680d8a8a1bd3843335e70a3be72f7cc8933b8bea3316f34b4ded3aef3a",
+      "bytes": 18068
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "36e584eadff7b76b35b9ecd3cd6676c7c35fc0414ae95cfcd51ed0e15b400836",
+      "bytes": 19544
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "4c3fbbc5c3eb4128d762a8c6becf11120c1c4647ffc23404615496f3ebf7cf83",
+      "bytes": 17354
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "acf90128210c5c5929dcaa777e5a31586cf9922f47155b95cc9ed7f9f1cafacb",
+      "bytes": 2855
+     },
+     {
+      "path": "tr/timings.json",
+      "sha256": "dbfc5ad0fdfbcbc348135ddc6eadb59a8b36acab8ef69bc2c7968e1b39f82dd9",
+      "bytes": 5712
+     },
+     {
+      "path": "tr/narration.mp3",
+      "sha256": "1ca67a0af96a4c5822bffa717c1944e24449711089926bfceeb3aa7fd14fddd7",
+      "bytes": 2171758
+     }
+    ]
+   }
+  },
+  {
+   "id": "hodja-pear-seed",
+   "version": 1,
+   "title": {
+    "tr": "Hoca'nın Armut Çekirdeği"
+   },
+   "moral": {
+    "tr": "Sabırla bakılan şey, herkese gölge ve tat olur."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 214
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "96411ca432b0ae4b6bf7dbd5d4b1d2a6f5faf1a6bf414f58069936639acdbc21",
+      "bytes": 643
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "4543529ac45cf5f7ea6c5d6978a7e940587b4f2fa0adf0cf48f817309d384e48",
+      "bytes": 17354
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "95408ef5b032e439c4a31f6c12f382bac32e589aea278ca19ae8afbc55b53b09",
+      "bytes": 17918
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "beb2f77c78ee181e2dd32080309a5312145e039d3b209fa1a1e3a865ded13554",
+      "bytes": 18086
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "59924e7ae51e9829ef9526da1d69b442c27f42735720e2e9dfa50f83f99430f4",
+      "bytes": 17360
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "9fcd85e969b1dd765696f90edc1334cb13871326a6e95b55a5c10056fa2a0bce",
+      "bytes": 3710
+     }
+    ]
+   }
+  },
+  {
+   "id": "kite-in-the-plane-tree",
+   "version": 1,
+   "title": {
+    "tr": "Çınardaki Uçurtma"
+   },
+   "moral": {
+    "tr": "Yardım istemek cesarettir; birlikte her şey kolaylaşır."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 215
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "03e26a4b5409c9161cfc4634718214eda539012357191ee2c7323925f2ea3ac8",
+      "bytes": 655
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "44d7ac79868d782860272740d9df6bdfa310d6d28febafe6bf8068d3ee837f54",
+      "bytes": 19186
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "4ac1e4e6f322b1cd6035eb24595a00e09375c76e5f4b6e66e7caead7f18f33cd",
+      "bytes": 18064
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "c364a6cdd97933ea52ff964f009906cb248e73100da5283c7f948e88e6eb8cde",
+      "bytes": 19148
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "aab7786ed7db05cdde9aec5f97904ddf058b1e11086e242b98f36fc71e0f9b0f",
+      "bytes": 17340
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "042538e6619e5b87500bb7b9bbc9ed2fab3c71265abbeb48580c15e39ade9313",
+      "bytes": 3610
+     }
+    ]
+   }
+  },
+  {
+   "id": "moon-in-the-well",
+   "version": 1,
+   "title": {
+    "tr": "Kuyudaki Ay"
+   },
+   "moral": {
+    "tr": "Önce dur, bak; sonra acele et."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 284
+   },
+   "narration": {
+    "tr": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "ed8a37483afe2933b33bf378e59e153f455cbdce3008b437bcf8fe491f096944",
+      "bytes": 600
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "244b4e8566b516c76119ee750eda1cb2c5ab3b0b11716396f96404fcc7c61d62",
+      "bytes": 17186
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "977021236a058638708ef52c0402b51b89bdbd24883e092d53095651be880646",
+      "bytes": 23664
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "e0ccbcac2182ff918e852d8ddaed55a66670302a1ad1b014f32bca0cb7b08192",
+      "bytes": 17204
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "9c86fd75b3ccc7b126fd330c958c5a0357a2c4d0b92dbe08f81213b35b3ecadc",
+      "bytes": 17386
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "b21bb0452b61639285906e758fdb26cdac35b9b172a6f4de4db49f5bd8ed78fe",
+      "bytes": 2891
+     },
+     {
+      "path": "tr/timings.json",
+      "sha256": "9bb505060b3eced9eb439a208c0f360a523da392f91f92a21997e33473809f67",
+      "bytes": 5967
+     },
+     {
+      "path": "tr/narration.mp3",
+      "sha256": "a1a794d3be454f9e903bee0cd82b3a63de5779a2884e6a589db05f8362f703ef",
+      "bytes": 2273949
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-spring-two-villages",
+   "version": 1,
+   "title": {
+    "tr": "Çeşmenin Sırası"
+   },
+   "moral": {
+    "tr": "Adil sıra, herkese yeter."
+   },
+   "ageBands": [
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 214
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "b9689b1b3d4f3348e2cf0e02ffb5092d616254757e20ecf3e9b29d07dd573a26",
+      "bytes": 621
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "8a132c15be46078178249fc1840055924bd1f74e568b8ccca3a9796e9dfdf49e",
+      "bytes": 24218
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "84969dbd734728ab8ec6b3ced4345bf1f1b71c3686b872abe8a4563997775d51",
+      "bytes": 18208
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "5211c6f5ad9af7d2a689f4945f363f4da9f9ea2f119c16ddeb519d302b93b64d",
+      "bytes": 23872
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "b016ded399c77da3ef4a4e922477136fd8a4a4a8b17b0c25ce36d137ab613bb3",
+      "bytes": 17440
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "fc5138da219363d2dd7e436bc665ba1b1825829881f4d3810e0ea082814ae810",
+      "bytes": 3530
+     }
+    ]
+   }
+  },
+  {
+   "id": "room-in-the-mitten",
+   "version": 1,
+   "title": {
+    "en": "Room in the Mitten"
+   },
+   "moral": {
+    "en": "There is always a little room for one more."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 222
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "f8d996a08a250bd448bdd45fdbf18178d8519d9520032467d5c6bfed136fdc9b",
+      "bytes": 662
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "6b24414a95877a750ac7ea90137f38557d90d24ccafabb65e450f152f593cf42",
+      "bytes": 20910
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "021aec953f45b39ede4f53b3c22387db8deea28d26f047725db2f17154fa59d9",
+      "bytes": 17142
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "772a45a30a7b08f4b158623c0ce77fffc47ec36c0ee174d71bd759a1d5346f43",
+      "bytes": 19582
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "16f9668f111d3d4e74e543b6030c3b105c14ef526777832e905ae586ef2964fc",
+      "bytes": 17254
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "61f38077d7a2cdc3e70ff9c82bd1026d3a69f4d06523a55fb6c8a7edb3f07580",
+      "bytes": 2643
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-teeth-big-net",
+   "version": 1,
+   "title": {
+    "en": "Small Teeth and the Big Net"
+   },
+   "moral": {
+    "en": "No one is too small to help."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 164
+   },
+   "narration": {
+    "en": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "02a291c49776b344f2919368c537d92f13e5dfa6c186f619f15aff07ec5daaa3",
+      "bytes": 626
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "09f2dbf26028dcb6c40c3c59bdddb642717f0f729e02ed8ecf71d1e87a38aeb2",
+      "bytes": 18080
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "906012c745dd9cbf11592b6c649d814803bf5aa06b6dd57a190df49eb12d72b7",
+      "bytes": 17070
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "9ff8597908678dc2973a5db9cb05162749e7b8d80fa325eb072dea51aaa8b979",
+      "bytes": 16964
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "27bc978b38853d2b58f8ece3250f5ef35dd9fc1664a83385372ea1a9bad49d1c",
+      "bytes": 17546
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "8826e449c6e29c7e43d4db54fdec0e73a849ce1937cabe836fb906242d392dd3",
+      "bytes": 2002
+     },
+     {
+      "path": "en/timings.json",
+      "sha256": "c45b43a1aedbda80435cfebec57ce9b6c849bf2d50e190791136d09c2ceda040",
+      "bytes": 5752
+     },
+     {
+      "path": "en/narration.mp3",
+      "sha256": "37dd421155025546d05f8e7676955c08b3e201fa0d5d1a1e5bbccac4db32866b",
+      "bytes": 1308673
+     }
+    ]
+   }
+  },
+  {
+   "id": "thank-you-soup",
+   "version": 1,
+   "title": {
+    "tr": "Eline Sağlık Çorbası"
+   },
+   "moral": {
+    "tr": "Şükretmek, sofradaki herkesi görmektir."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 210
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "43e5c415a0577e364109b8bc2f58c70252cb07ed357a8556fb3d42ba8c9e4ced",
+      "bytes": 636
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "3f4008905be9572daff765cebc2755666255a201c75da645b6ba57b4b6f2a583",
+      "bytes": 19790
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "1841e7cb17fad3e1e34439be9a285c560863e48f1738e93d2bde6383b9452523",
+      "bytes": 17106
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "ee134a5d4f67e46f5e650e83dd8e4ebdfa0a9f73fa721ea2524f01f8fde70ebd",
+      "bytes": 16960
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "834dbc92d094dade46e4f09311044b25ad50f67962bd26ffb109fc21fcf7dcc2",
+      "bytes": 17360
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "140e4b3fc30147a416f0e907ee695bfcbf3a1f2c357db5a3a00680e6cac620a8",
+      "bytes": 3626
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-borrowed-lantern",
+   "version": 1,
+   "title": {
+    "tr": "Ödünç Fener"
+   },
+   "moral": {
+    "tr": "Verilen söz, yağmurda da tutulur."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 264
+   },
+   "narration": {
+    "tr": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "afaeb93d0ac60ef538b77d30c276eebd7f62e52b8ffabd61dea7710fe7506dea",
+      "bytes": 615
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "3728f1380171b1240783075871e6460420418af4be687b50d3d47b9c5dc90735",
+      "bytes": 17158
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "03cea5bb2555a58df24ebfc7a6c70082c115d29d0955ff54674f5e4a361c6906",
+      "bytes": 21046
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "292fadc6da1aa71ff9580b70ab73d748994541ddccc994c7fc2521dc60f8fb1e",
+      "bytes": 17362
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "e14ec650da3b9b33747fd0c0966fd3100d17237a7ba66e5b1a79cf7fa937988f",
+      "bytes": 17266
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "fd610d84a1e6559fbdb0d4be50f3f219e5bcdda40222fd92088f8445c503d130",
+      "bytes": 2749
+     },
+     {
+      "path": "tr/timings.json",
+      "sha256": "6755c371e6a55580368212fa2766b455d967bdd072410e41036b15670c7b8c0d",
+      "bytes": 5510
+     },
+     {
+      "path": "tr/narration.mp3",
+      "sha256": "994d728d6d1da6a479baa34b229435eaa477a31ae01f8f938db38b4019e766f5",
+      "bytes": 2114498
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-cookie-crumbs",
+   "version": 1,
+   "title": {
+    "en": "The Cookie Crumbs"
+   },
+   "moral": {
+    "en": "Telling the truth feels lighter than hiding it."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 155
+   },
+   "narration": {
+    "en": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "c14a48d0780c95554df39ad2ddfd689acf1089cb678a2a19131b2e1f7aa105d6",
+      "bytes": 638
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "84e724fde7b5a3d854e21571363b4b78632d288a9b383f49016d46e623d1ae64",
+      "bytes": 19788
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "ab12aeb8462d767b3e355b97572e9dc3a17fe0af8b2acb7149838f0c9102d042",
+      "bytes": 16132
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "968d34accb9e4a01ceb621081663748597656b32e42bc97acb107e00f79c51ba",
+      "bytes": 17202
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "168afc10367edded74f73dab15d0ad6fa187f9a93e925821d4f3dc185d6063f4",
+      "bytes": 17350
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "2b57cd6ee874306ad589f3d41d509871ba82fe2ef4596138102c770053670a6b",
+      "bytes": 1975
+     },
+     {
+      "path": "en/timings.json",
+      "sha256": "3e8e1274c6b4d38ba0f018262878e3fdf449239de110ea638641057f70cc34d3",
+      "bytes": 5262
+     },
+     {
+      "path": "en/narration.mp3",
+      "sha256": "ae3d8145277e8b6814ac52beb581b531aac108ce2a28e2c794ae70734f8b512b",
+      "bytes": 1239500
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-lantern-promise",
+   "version": 1,
+   "title": {
+    "en": "The Lantern Promise"
+   },
+   "moral": {
+    "en": "A promise is a small light you keep for someone else."
+   },
+   "ageBands": [
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 231
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "acd62f77f3c1a6680e21e85b8323b44992d620caf6506282576fe85c8aa9f0c4",
+      "bytes": 634
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "ebb1e7b01f4bd24540fae5324f16fb0d3941c90d3c867bbfb2894f2c1a647cb6",
+      "bytes": 17074
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "814938d5075ec7fdf38e8167a24ba54ddf685248a3571862f061231315fcea50",
+      "bytes": 23548
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "afa857efede0fee0a72bed267431a0e7ce73c99c37eb62195b2df0e05c933451",
+      "bytes": 18012
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "834851082ee53993e714c2e962a058483c58bc9cc053acb98cd7c5e7ff814946",
+      "bytes": 17436
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "820da6c0a47ee0a226287de60a5edb17f4fccc9b5627b37418b36c9db067d93b",
+      "bytes": 2782
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-lonely-giant",
+   "version": 1,
+   "title": {
+    "tr": "Yalnız Dev"
+   },
+   "moral": {
+    "tr": "Farklı olana nazik davranınca dostluk doğar."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "tr"
+   ],
+   "durationSec": {
+    "tr": 224
+   },
+   "narration": {
+    "tr": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "b986da1a6f00abfb680dc00ea76a52c79ac18344aa83ae52c15d474f446ad90d",
+      "bytes": 624
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "2edbda8f94a130bb49e63cc0a7f1d46fa0b564bba92cb0c0e2c1ec5a99325069",
+      "bytes": 18054
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "519a12f17ad54d25d4deb4c2dc771bec4b2f41ff1c3ea9fb14d3050d12bb71be",
+      "bytes": 17066
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "0c9b05f550fbc618c3606089fa27afd775a5f0fa2a49a3813e6f1a0acc36f075",
+      "bytes": 16972
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "5f2af7173ad643d960312cf240532ff44b1aaed0cf0728b44714dde6bc0b6982",
+      "bytes": 17506
+     }
+    ],
+    "tr": [
+     {
+      "path": "tr/text.json",
+      "sha256": "ced179ec778c935c04c0b9c2e65db71fd2e47897baffb2030521f170973a939a",
+      "bytes": 3821
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-owl-who-listened",
+   "version": 1,
+   "title": {
+    "en": "The Owl Who Listened"
+   },
+   "moral": {
+    "en": "Listening well is a way of caring."
+   },
+   "ageBands": [
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 227
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "69933787211b92a953a6cd202742a3da0e72b65e24687955fb55119c27579395",
+      "bytes": 638
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "12ab7f98abb778dc90afcb89ed715288e9833ffda3aab3e1da3cb56245c218ce",
+      "bytes": 18262
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "4021d3f59fec298687a4e5b0def3d48b8ef7d6f16f5f0701c36c40b244f12477",
+      "bytes": 17054
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "b8107f52a1e134c10cd110256d8cc7a455031741d379a705b4924aaa0fc787d2",
+      "bytes": 17820
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "85eec6f2ddc1407ba59daf48b24b3215b72c3b0182735ac7ea0b79ed4a7ed698",
+      "bytes": 17208
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "593a1beb5fa34bcf73930d392df86b797e2df58d52056ebeb26dce6a5588fa6c",
+      "bytes": 2639
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pebble-jug",
+   "version": 1,
+   "title": {
+    "en": "The Pebble Jug"
+   },
+   "moral": {
+    "en": "Keep trying, gently, and the water will rise."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 154
+   },
+   "narration": {
+    "en": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "a6d4f18d9e8525e2da1e050b89e5704276927333cafc0167563a987788011b99",
+      "bytes": 614
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "9334eeecd831e33b15cae231deed1fa19d412f4b49717be20794a680f8476786",
+      "bytes": 17894
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "4983b30aa965d6487ec020ec540bba94663c76ad7c0670b06d19e96ea1bb7d1c",
+      "bytes": 18286
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "4194b243799b526193e2d2d95476b1a2c9c66f3c1650c17bfa0e9a386884bb15",
+      "bytes": 20000
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "a427baf03fdce002fc76d0fc923b1698f60fc42a8787aa5ace59116562c670f3",
+      "bytes": 17196
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "15cf7172d2608488e61082d9151c8036994a99f7e8ea2239144c0ab17f0ab283",
+      "bytes": 1901
+     },
+     {
+      "path": "en/timings.json",
+      "sha256": "e5045d44f78a99918ed311aa1c6a6defaad647d05cba6929f1d3d1887ca18b28",
+      "bytes": 5279
+     },
+     {
+      "path": "en/narration.mp3",
+      "sha256": "b778149b7f9fbc47c6d31983f5a4f1b0fcac91abedc823329d335388ff5353de",
+      "bytes": 1234067
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pebble-soup",
+   "version": 1,
+   "title": {
+    "en": "The Pebble Soup"
+   },
+   "moral": {
+    "en": "Sharing a little makes enough for everyone."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 233
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "555c04023721f1bb409c253b384f2f56c467175acd947fff5318a4fd404a85f5",
+      "bytes": 634
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "98af48ca6c683289398c4fd9580787e0335cdf07491752bcadbf1cd9fdaf4ce5",
+      "bytes": 17240
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "20ca04a5c453b3cd3ff257f3a09eae4311e5929b5a4f7ebb85d8d9951ea578c6",
+      "bytes": 19664
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "6eb863929c30ff38c797c53c30358a011909a22adb7db0750130399610fc8a9c",
+      "bytes": 16954
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "11c47076d3187ae69312660eb7e651f8b90d3b1363051681e4b0273509f1609a",
+      "bytes": 17310
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "46a73b9991b276e12392fefea4052aed69ca3021ee417d8d598afa9f38334655",
+      "bytes": 2748
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-thank-you-note",
+   "version": 1,
+   "title": {
+    "en": "The Thank-You Note"
+   },
+   "moral": {
+    "en": "Notice kindness, and say thank you."
+   },
+   "ageBands": [
+    "3-5"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 168
+   },
+   "narration": {
+    "en": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "b428f34a262881b9a24e96bd355da19bb2d81c5d1f8d0975d78832aab8b19c0b",
+      "bytes": 604
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "e8ad339344e53d4c8aa77e1b74b50fa614897be015494f46bc6a71d1f77e941a",
+      "bytes": 17140
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "c09304895779c0a7fa9ce33d02cd493cba348eac11b8ea7911ab6bb15e4bac10",
+      "bytes": 17018
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "f324bb1b54db15d83d8b3b5e32e27d3c72a7ca720510de3077675cedb46cf3fc",
+      "bytes": 19554
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "48e036da97d1b371ada3430fb1331451dfe6a4f0bd3453e9cf0df8c739f24cef",
+      "bytes": 17362
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "b6bf4668dda87b2af7fa6ef81dd419654a00791604ceebf24d71bc4f4899d0db",
+      "bytes": 2022
+     },
+     {
+      "path": "en/timings.json",
+      "sha256": "a75cd0cc9d4c6d2bb8e1b2419ef328fa584747a6262b9e1d6821268e7e088f10",
+      "bytes": 5546
+     },
+     {
+      "path": "en/narration.mp3",
+      "sha256": "92c6ab81514f118f8c7c06b117d4958e5195d84f407feb1cfe9d5366dcb0f8b5",
+      "bytes": 1346289
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-three-bears-and-the-little-chair",
+   "version": 1,
+   "title": {
+    "en": "Sorry for the Little Chair"
+   },
+   "moral": {
+    "en": "A kind apology, with a helping hand, makes things right."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 229
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "2fafebde9730f8a423ceab841ccd2993f5aef8c53d439d4fb226e447185c034f",
+      "bytes": 659
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "3e9e7c661a7f17de4a9f7d80061ef346855efb0581bbde3b581d72a67b828086",
+      "bytes": 18038
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "a4e241342134241ba6761427389c1f883760b4e9e8082cd390992977b2d860be",
+      "bytes": 19596
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "6fc925f09b6ecd988c831e765ac4781c7dffcfc0e4cdd8d4495dca098b03c076",
+      "bytes": 17228
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "05d74e7b54e85409652a62be439e3199acdd1c1f2b936a4f186e1b2be8049db6",
+      "bytes": 17238
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "669a397d0fc7de025bf84555c38247191014b0b1a7efa55cb58677c1bd20c0fc",
+      "bytes": 2669
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-wind-and-the-sun-and-the-scarf",
+   "version": 1,
+   "title": {
+    "en": "The Wind, the Sun and the Red Scarf"
+   },
+   "moral": {
+    "en": "Gentleness works better than force."
+   },
+   "ageBands": [
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 226
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "bf6e9664cfa617827cd35b758bfc5b9b4335aee7adffed3b75722a26e17e0b66",
+      "bytes": 644
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "7736e0876bdad29fe4c851370105316f59a2171f336c2e83371608e69431c312",
+      "bytes": 17942
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "c2ca6740bf92ed2f11358cf3675ccdf3e4763f467616c58e159a8578ba6c93df",
+      "bytes": 19106
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "298c43f629eaa3a2409470df8b86462d822c231d6f695b64a3b7416d13d46eb1",
+      "bytes": 20078
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "cdc5e0a5627b573de02cffb1f44215c1aa6b8e14d8a0a799458c454c8b69d348",
+      "bytes": 17272
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "2deac9317c997d2c94815368ccd3c6ae36de0df7933058fc1c0214ba20cdc5c4",
+      "bytes": 2641
+     }
+    ]
+   }
+  },
+  {
+   "id": "tortoise-and-hare-together",
+   "version": 1,
+   "title": {
+    "en": "The Last Mile, Together"
+   },
+   "moral": {
+    "en": "Going together is better than going fast."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": true,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 162
+   },
+   "narration": {
+    "en": "recorded"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "128fd89347c21ef6dc8f9001b45c11cef867a2b0ffd71e0042a76188e3922527",
+      "bytes": 645
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "678ac5e3dd87f7c2e87a0409df326104c5fcede1c4d918454cfcfa2d155d0eaa",
+      "bytes": 18410
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "6fabe0a3de1a757b19e9345675934ccc35ce554a8101543e0532a7a1af8097b2",
+      "bytes": 18100
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "145b2980566aa99549a700af4a8a33a759966dfe404b499d1a45b2b6087aaaf3",
+      "bytes": 19632
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "858639d6282949aee16451499bb51facb8afb2b4efa5f9e5defbf8a79ecd375d",
+      "bytes": 17288
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "767380e4828505a1e03c0f0c0fe471ed58fbf1d11cc6b32f22159300af2b128f",
+      "bytes": 1908
+     },
+     {
+      "path": "en/timings.json",
+      "sha256": "c615f469ce319be2d332f4d23d52031a5101b5be7183583fe1a8107d3c8cc8e2",
+      "bytes": 5385
+     },
+     {
+      "path": "en/narration.mp3",
+      "sha256": "efb793a770b1bdf45c2a55a78947ef8bc695a1fdbce4a4608983fedce90a0d82",
+      "bytes": 1299060
+     }
+    ]
+   }
+  },
+  {
+   "id": "waiting-for-the-night-garden",
+   "version": 1,
+   "title": {
+    "en": "Waiting for the Night Garden"
+   },
+   "moral": {
+    "en": "Good things grow slowly, and waiting is part of growing."
+   },
+   "ageBands": [
+    "3-5",
+    "6-8"
+   ],
+   "alwaysFree": false,
+   "languages": [
+    "en"
+   ],
+   "durationSec": {
+    "en": 214
+   },
+   "narration": {
+    "en": "device"
+   },
+   "cover": "img/01.webp",
+   "files": {
+    "common": [
+     {
+      "path": "meta.json",
+      "sha256": "568b1f1e8957203168ac3e12d4bcc8276cede6925b46b74fe4eaa3de42351a81",
+      "bytes": 668
+     },
+     {
+      "path": "img/01.webp",
+      "sha256": "36a73d087405b48ff1dfc1abe4776059a70408c8652622dad3f530cc23f77080",
+      "bytes": 17422
+     },
+     {
+      "path": "img/02.webp",
+      "sha256": "e2141df40566a2ce3b4471cd5c9485e24298024bb8eb11d70ac9b0740697c368",
+      "bytes": 17214
+     },
+     {
+      "path": "img/03.webp",
+      "sha256": "0261393613ba0e8c4d8f30120e1e698ac181c0ffaca2b73fb96ac220de6b0924",
+      "bytes": 18000
+     },
+     {
+      "path": "img/04.webp",
+      "sha256": "d76cc9a26a0e73f9aceb12c681ccba13b4854835711ef1c737b394a8b5ff4c99",
+      "bytes": 17316
+     }
+    ],
+    "en": [
+     {
+      "path": "en/text.json",
+      "sha256": "81da1943abec544a69410aad640d99c442352e82fd3007b79f875f2df79fda2d",
+      "bytes": 2581
+     }
+    ]
+   }
+  }
+ ]
+}

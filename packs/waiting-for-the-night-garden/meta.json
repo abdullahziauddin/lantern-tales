@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "waiting-for-the-night-garden",
+ "version": 1,
+ "title": {
+  "en": "Waiting for the Night Garden"
+ },
+ "moral": {
+  "en": "Good things grow slowly, and waiting is part of growing."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "pet",
+  "grandfather"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 214
+ },
+ "narration": {
+  "en": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 4
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 7
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

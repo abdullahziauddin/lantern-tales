@@ -1,0 +1,49 @@
+{
+ "formatVersion": 1,
+ "id": "the-owl-who-listened",
+ "version": 1,
+ "title": {
+  "en": "The Owl Who Listened"
+ },
+ "moral": {
+  "en": "Listening well is a way of caring."
+ },
+ "ageBands": [
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "owl",
+  "hedgehog",
+  "hare",
+  "frog"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 227
+ },
+ "narration": {
+  "en": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

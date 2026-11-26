@@ -1,0 +1,51 @@
+{
+ "formatVersion": 1,
+ "id": "room-in-the-mitten",
+ "version": 1,
+ "title": {
+  "en": "Room in the Mitten"
+ },
+ "moral": {
+  "en": "There is always a little room for one more."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "pet",
+  "mouse",
+  "hedgehog",
+  "hare",
+  "fox"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 222
+ },
+ "narration": {
+  "en": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

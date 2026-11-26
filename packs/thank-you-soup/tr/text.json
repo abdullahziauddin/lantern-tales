@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Eline Sağlık Çorbası",
+ "moral": "Şükretmek, sofradaki herkesi görmektir.",
+ "paragraphs": [
+  "Bir akşam babaannesi mutfakta mercimek çorbası pişirdi. Mutfak sıcak ve güzel kokuyordu. {name} masaya oturup kaşığını eline aldı. Çorba buğu buğu tütüyordu. Pencerenin önündeki saksıda fesleğen mis gibi kokuyordu. Yanında kalın, kıtır kıtır bir dilim ekmek de vardı.",
+  "{name} çorbayı yemeye başladı. Çok güzeldi ama acıkmıştı, bu yüzden hiçbir şey söylemeden kaşıkladı. Kaşığı bitirip tabağını itti. Babaanne ona baktı, gülümsedi ve hiçbir şey demedi. Karnı doymuştu ama içi tam doymamış gibiydi. Sofrada çatal bıçak sesinden başka bir ses yoktu.",
+  "Gece olunca {name} yatağına girdi. Ama uyku gelmedi. İçinde küçük bir şey rahatsız ediyordu. Pencereden aya baktı. Sonra çorbayı düşündü. Çorbanın tadı hâlâ ağzındaydı. Çarşaf serin, yastık yumuşaktı ama gözleri açıktı. Dışarıdan bir bekçi kuşunun uzak sesi geliyordu.",
+  "{name} \"Bu çorba nereden gelmişti?\" diye düşündü. Mercimek tarladan gelmişti. Tarlada bir çiftçi çalışmıştı. Yağmur yağmıştı, güneş doğmuştu. Soğan, havuç, biraz tuz, biraz yağ, hepsi bir yerden gelmişti. Kâse, kaşık, tencere, ocak; hepsinin bir yapıcısı vardı. Bir an gözlerini kapadı ve tüm bu insanları gördü: çiftçiyi, kamyoncuyu, bakkalı.",
+  "Sonra babaannesinin elleri aklına geldi. Akşam üzeri mutfakta durmuş, soğanları doğramış, tencerenin başında beklemişti. Çorbanın sıcak olması için sabırla karıştırmıştı. Bunların hepsi {name} için yapılmıştı. O ellerin ne kadar çok şey yaptığını ilk kez fark etti. Elleri sıcaktı, parmakları soğanın kokusunu taşıyordu.",
+  "{name} yavaşça kalktı. Çıplak ayaklarıyla yumuşak halıdan geçip mutfağa gitti. Babaanne hâlâ oradaydı, tencereleri yıkıyordu. {pet} de ayaklarının dibinde bir köşede uyukluyordu. Mutfaktaki lamba sarı, sıcak bir ışık veriyordu. Yer soğuktu ama {name} için bu önemli değildi.",
+  "\"Babaanne,\" dedi {name} usulca. \"Çorba çok güzeldi. Elinize sağlık. Teşekkür etmeyi unuttum.\" Babaanne ellerini sildi, {name|acc} kucakladı. \"Hiç unutma yavrum,\" dedi, \"ama şimdi hatırladın ya, işte bu da güzel.\" Babaannenin gözleri bir an parladı ve gülümsemesi yayıldı. Sözcükler biraz utangaç çıktı ama içtendi.",
+  "Babaanne tencerenin dibinden kalan son bir kaşık çorbayı küçük bir kâseye koydu. İkisi birlikte pencerenin önünde, ay ışığında oturup çorbayı paylaştılar. Çorba hâlâ ılıktı, hâlâ lezzetliydi. Kâsedeki çorba ay ışığında küçük bir altın gölet gibiydi. Gece sessizdi, yalnızca saatin tik takı duyuluyordu. Ay ışığı pencerenin camından mutfağa süzüldü.",
+  "\"Her yemeğin arkasında birçok el vardır,\" dedi babaanne. \"Çiftçinin eli, bakkalın eli, benim elim. Hepsine bir teşekkürü hak eder.\" {name} başını salladı. İçindeki küçük huzursuzluk gitmişti. Çorbanın buharı pencereye değip incecik bir sis yaptı. {name} bu sözü kalbine yazar gibi bir kenara koydu.",
+  "Yatağına döndü. Babaanne battaniyesini çekti, alnına bir öpücük kondurdu. Pencerede ay parlıyordu. {name} derin bir nefes aldı. Sıcak çorbanın ve sıcak ellerin düşüncesiyle gözleri kapandı, ve uykuya daldı. Sessizlik sıcaktı, hiç soğuk değildi. {name} bu gece kalbinin hafif olduğunu fark etti."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Kuyudaki Ay",
+ "moral": "Önce dur, bak; sonra acele et.",
+ "paragraphs": [
+  "Köyün meydanında, eski bir çınarın altında yosunlu bir taş kuyu vardı. Bir akşam {name}, komşusu Nasreddin Hoca ile birlikte eve dönüyordu. Gökyüzünde yuvarlak, sarı bir ay yükselmişti ve her yer yumuşak bir ışıkla doluydu. Kurbağalar uzaktan usul usul şarkı söylüyordu.",
+  "Kuyunun önünden geçerken {name} durdu. \"Hoca amca, bak!\" dedi. \"Ay kuyuya düşmüş!\" Sesi küçük bir fısıltıydı, çünkü ayı ürkütmek istemiyordu. Hoca \"Ne dedin, ne dedin?\" diye kulağını uzattı.",
+  "Hoca eğilip baktı. Kuyunun karanlık suyunda gümüş gibi parlayan yuvarlak bir ay yüzüyordu. Hoca sakalını sıvazladı. \"Aman, bu iş acele ister,\" dedi. \"Ayı kurtarmalıyız. Gökyüzü ayı çok özler!\" Kuyudan taze toprak ve serin su kokusu yükseliyordu.",
+  "Hemen bir ip ve bir kova getirdiler. Kovayı kuyuya sarkıttılar. Kova suya değdi, su dalgalandı ve ay küçük küçük gümüş parçalara bölündü. \"Parçalanıyor!\" diye telaşlandı Hoca. \"Ay, ay! Ne yaptık biz?\" Kova yerinde sallandı, ip gıcırdadı. Ay yavaşça dağıldı gitti.",
+  "{name} derin bir nefes aldı. \"Hoca amca, bir dakika bekleyelim,\" dedi. \"Belki suyu biz karıştırıyoruzdur. Önce suyun durulmasına izin verelim.\" İkisi de kuyunun yanına oturdu. Kimse konuşmadı. Hoca sabırsızlıkla bıyığını çekiştirdi ama bekledi. {name|gen} sabrı ona da bulaşmıştı.",
+  "Su yavaş yavaş sakinleşti. Halkalar küçüldü, küçüldü, kayboldu. Ay parçaları birleşti, yine yuvarlak, parlak bir ay oldu. {name} başını kaldırıp gökyüzüne baktı. Gece duman gibi sessizdi. Bir yaprak bile kıpırdamadı.",
+  "\"Hoca amca, yukarı bak,\" dedi gülerek. \"Ay göğün üstünde, hâlâ yerinde. Kuyudaki, onun yansıması. Su, aynaya benziyor.\" Hoca başını kaldırdı, sonra kuyuya, sonra yine göğe baktı. Hoca bir gözünü kıstı, sonra öbürünü.",
+  "\"Vay canına,\" dedi Hoca ve kahkaha attı. \"Önce bakmak gerekirmiş. Bana güzel bir şey öğrettin küçük dostum.\" Birlikte kuyunun kenarına oturup iki aya da selam verdiler. Biri yukarıdaydı, biri aşağıda. \"Demek ki ay hep oradaymış,\" diye ekledi, \"ben yalnızca aşağıya bakıyormuşum.\"",
+  "Dönüş yolunda Hoca eline bir minik taş aldı ve cebine koydu. \"Bu taş ayı kurtarmadı,\" dedi gülümseyerek, \"ama bugün için hatıra olsun.\" {name} elini Hoca'nın koluna koydu. İkisi kalan yolu sessizce, yavaş yavaş yürüdü.",
+  "Eve dönerken {name} esnemeye başlamıştı. Ay yol boyunca onunla yürüdü, çatıların üstünden, ağaçların arasından. {name} yatağına girince pencereden baktı. Ay oradaydı, sakin ve yuvarlak. Gözleri kapandı ve uykuya daldı."
+ ],
+ "fallbacks": {}
+}

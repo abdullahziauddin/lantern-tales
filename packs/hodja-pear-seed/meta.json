@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "hodja-pear-seed",
+ "version": 1,
+ "title": {
+  "tr": "Hoca'nın Armut Çekirdeği"
+ },
+ "moral": {
+  "tr": "Sabırla bakılan şey, herkese gölge ve tat olur."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "hodja",
+  "pet"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 214
+ },
+ "narration": {
+  "tr": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 5
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 7
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

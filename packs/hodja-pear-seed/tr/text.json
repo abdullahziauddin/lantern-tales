@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Hoca'nın Armut Çekirdeği",
+ "moral": "Sabırla bakılan şey, herkese gölge ve tat olur.",
+ "paragraphs": [
+  "Köyün kenarında, çınar ağacının yanında küçük, boş bir toprak parçası vardı. Bir sabah {name} oradan geçerken komşusu Nasreddin Hoca'yı gördü. Hoca eğilmiş, toprakta küçük bir çukur kazıyordu. Sabah serindi, çimenlerin üstünde ince bir çiğ parlıyordu. Hoca'nın eşeği yanında otlanırken kulaklarını oynatıyordu.",
+  "\"Günaydın Hoca amca,\" dedi {name}. \"Ne yapıyorsun?\" Hoca avucunu açtı. İçinde küçücük, kahverengi bir armut çekirdeği duruyordu. \"Bir armut ağacı dikiyorum,\" dedi. Çekirdek avucunun içinde minik bir kahverengi boncuk gibi duruyordu.",
+  "Yoldan geçen iki komşu durup güldü. \"Hoca, armut ağacı yıllar sonra meyve verir! Bu iş çok uzun sürer!\" Hoca omuz silkti. \"Meyvesini kim yerse yesin,\" dedi, \"ağaç yine de güzel olur.\" {name} gülenlere dönüp bir şey söylemedi, yalnızca çekirdeğe baktı. Biri alaycı alaycı eşeğine bile armut yedirmeyi düşündüğünü söyledi. Hoca yalnızca sakalının ucuyla güldü.",
+  "{name} çekirdeği Hoca'nın avucundan nazikçe aldı ve çukura bıraktı. Üstünü toprakla örttüler. Sonra {name} eve koştu, küçük bir kovayla su getirdi. {pet} de peşinden gelip toprağı koklayarak yanlarına oturdu. Toprak soğuk ve yumuşaktı, parmaklarının arasından ince ince akıyordu.",
+  "Ertesi gün hiçbir şey olmadı. Üçüncü gün de olmadı. {name} her sabah gelip toprağa baktı. Bir gün biraz üzgün, \"Hoca amca, çıkmıyor,\" dedi. Hoca gülümsedi. \"Toprağın altında çalışıyor. Çalışanı acele ettirmeyiz, yalnızca su veririz.\" Her sabah aynı yere gidiyor, aynı çakıl taşının yanında duruyordu. Beklemek ilk günlerde yavaş, ağır ağır geçti, sanki zaman bir kaplumbağa gibiydi.",
+  "{name} sabretti. Her sabah kovayı doldurdu, toprağı suladı. Ve bir sabah toprağın içinden minik, yeşil, kıvrık bir şey çıktı. {name} nefesini tuttu. Ucunda iki küçücük yaprak vardı. Günler geçtikçe kovadaki su ağırlaştı ama {name|gen} kolları güçlendi. Çekirdeğin üstündeki toprak her gün biraz daha koyulaşıyor, serinliğini koruyordu.",
+  "\"Hoca amca! Çıktı!\" diye seslendi. Hoca koşar adım geldi. İkisi yan yana çömelip fidana baktılar. Rüzgâr esti, yaprakçıklar hafifçe eğildi. Sanki \"merhaba\" diyorlardı. Hoca sevinçten sakalını sıvazladı, gözleri parladı.",
+  "Mevsimler birbiri ardına geçti. Fidan boy attı, gövdesi kalınlaştı, dalları yayıldı. Bir bahar beyaz çiçeklerle doldu. Arılar vızıldayarak geldi. Yaz sonunda dalların ucunda ilk sarı armutlar göründü. Köy çocukları gölgesinde saklambaç oynamaya başladı. Kış gelince fidanın üstüne ince, beyaz bir kar battaniyesi örtüldü ve ağaç sessizce uyudu.",
+  "{name} ilk armudu dikkatle kopardı ve parçalara böldü. Birini Hoca'ya, birini gülen komşulara verdi. Armut öyle tatlı, öyle sulu çıktı ki herkes bir an sustu, sonra gülümsedi. Armutun kokusu bütün meydana yayıldı, tatlı ve serindi. Komşuların dili tutuldu, utanıp gülümsediler. Biri \"Hoca, haklıymışsın,\" diye mırıldandı.",
+  "Akşam ağacın gölgesinde otururken {name} esnedi. \"Beklemek uzun sürdü,\" dedi, \"ama değdi.\" Hoca başını salladı. Yıldızlar yaprakların arasından bakıyordu. {name} gözlerini kapadı ve uykuya daldı. Yaprakların arasında bir kuş kıpırdandı ve usulca ötüp sustu. Bu akşam sessizlik, sıcak bir şarkı gibiydi."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

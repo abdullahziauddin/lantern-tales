@@ -1,0 +1,47 @@
+{
+ "formatVersion": 1,
+ "id": "the-pebble-jug",
+ "version": 1,
+ "title": {
+  "en": "The Pebble Jug"
+ },
+ "moral": {
+  "en": "Keep trying, gently, and the water will rise."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "crow"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 154
+ },
+ "narration": {
+  "en": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 8
+  }
+ ]
+}

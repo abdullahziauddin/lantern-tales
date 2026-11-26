@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "fig-tree-over-the-wall",
+ "version": 1,
+ "title": {
+  "tr": "Duvarın Üstündeki İncir"
+ },
+ "moral": {
+  "tr": "Paylaşılan incir daha tatlı olur."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "neighbour",
+  "pet"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 271
+ },
+ "narration": {
+  "tr": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 2
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 5
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

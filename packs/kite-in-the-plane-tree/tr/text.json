@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Çınardaki Uçurtma",
+ "moral": "Yardım istemek cesarettir; birlikte her şey kolaylaşır.",
+ "paragraphs": [
+  "Mahallenin ortasında kocaman, yaşlı bir çınar ağacı vardı. Dalları o kadar genişti ki yazın bütün sokağa gölge yapardı. O gün hava hafif rüzgârlıydı ve {name} yeni uçurtmasını uçurmak için çıkmıştı. Yapraklar rüzgârda uyuklar gibi sallanıyordu. Çınarın gövdesine yaslanan eski bir bank, her zaman çocukları beklerdi.",
+  "Uçurtma kırmızıydı, kuyruğunda mavi kurdeleler vardı. {name} ipini tuttu, koştu ve uçurtma göğe yükseldi. Rüzgâr onu nazikçe taşıyordu. {pet} de arkasından zıplayarak koştu. Kuyruğundaki kurdeleler rüzgârda dans etti. {name} bir an göğe, uçurtmaya baktı ve çok mutlu oldu.",
+  "Ama rüzgâr birden yön değiştirdi. Uçurtma sallandı, döndü ve çınarın en yüksek dallarından birine takıldı. İp gerildi, sonra gevşedi. Uçurtma oradan sarkıp kaldı. Uçurtma bir kuş gibi sallanıyor, ipi hâlâ ağaca dolanıyordu. Hiç kimsenin suçu yoktu, rüzgâr kendi yoluna gitmişti.",
+  "{name} ağacın dibine gitti, başını kaldırıp baktı. Çok yüksekti. Ağaca tırmanmayı bile düşünmedi, çünkü bunun güvenli olmadığını biliyordu. İçinden \"Ne yapacağım şimdi?\" diye geçirdi. Ağacın gövdesi, bir fil gibi kocaman ve sakindi. Başını ne kadar kaldırsa da dalları sayamadı.",
+  "Önce kendi başına denemek istedi. Atlayıp ipi yakalamaya çalıştı ama yetişemedi. Sonra bir sopa aradı, çok kısa kaldı. Biraz üzülerek oturdu. Ama sonra bir şey fark etti: sokağın öbür ucunda komşular vardı. Sokaktaki kediler bile ona sessizce bakıyordu. {name} ayağını yere vurmadı, kızmadı da; yalnızca düşündü.",
+  "{name} cesaretini topladı ve manav Süleyman Amca'ya seslendi: \"Süleyman Amca, uçurtmam çınara takıldı. Bana yardım eder misiniz?\" Süleyman Amca gülümsedi. \"Tabii yavrum, yardım istemek ayıp değil.\" Süleyman Amca elindeki kasayı yere bırakıp koşar adım geldi. Teşekkür etmeyi de unutmadı.",
+  "Süleyman Amca bir merdiven getirdi ama merdiven yetmedi. Berber Murat Abi uzun bir bambu sırık getirdi. Terzi Fatma Teyze elini kaldırıp \"Ben tutarım merdiveni,\" dedi. Bir de komşu çocuklar geldi, hepsi merdivenin dibinde durdu. Çocuklar \"Ben de tutayım!\" diye bağırışıp sevinçle zıpladı. Bir çocuk tezgâhtan taze ayran getirdi, herkes bir yudum içti.",
+  "Herkes bir işe koyuldu. Biri merdiveni tuttu, biri sırığı uzattı, biri ipi gösterdi. {name} aşağıdan \"Biraz sola, biraz yukarı!\" diye yol gösterdi. Sonunda sırığın ucu uçurtmanın ipine ilişti ve yavaşça çekti. Rüzgâr bu kez onlara yardım etmek ister gibi hafifçe esti. {name} hiç bu kadar çok kişinin ona yardım ettiğini görmemişti.",
+  "Uçurtma ağır ağır aşağı süzüldü, {name|gen} ellerine kondu. Hiç yırtılmamıştı. Herkes alkışladı. {name} hepsine tek tek teşekkür etti. O akşam çınarın altında hep birlikte oturup çay içildi. Hepsinin yüzünde güneşin son ışığı gibi sıcak bir gülümseme vardı. Uçurtmanın kuyruğundaki kurdeleler tekrar dans etmeye başladı.",
+  "{name} yatağına girince uçurtmayı yastığının yanına koydu. Rüzgâr pencerenin dışında usulca esti. Yardım istemek hiç de zor değilmiş. Gözleri yavaşça kapandı ve uykuya daldı. Elinde hâlâ ipin pürüzlü, sıcak dokusu vardı. Sokak lambaları tek tek yandı."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

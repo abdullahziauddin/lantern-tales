@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Yalnız Dev",
+ "moral": "Farklı olana nazik davranınca dostluk doğar.",
+ "paragraphs": [
+  "Köyün arkasındaki tepede bir dev yaşardı. Boyu çınar ağacından uzundu, elleri küreğe benzerdi. Ama köylüler onu hiç görmemişti, çünkü dev kendi büyüklüğünden utanırdı ve hep tepenin arkasında beklerdi. Köy çocukları tepeye bakar, \"Orada ne var acaba?\" diye merak ederdi. Rüzgâr onun nefesini taşır, ağaçlar da ona yol açardı.",
+  "Bir gün {name}, babaannesinin verdiği sıcak simitlerle tepeye çıktı. Yanında {pet} de vardı. Tepenin arkasına geçince taş gibi büyük bir şeyin kıpırdadığını gördü. Dev, bir ağacın dibine oturmuş, ellerini dizlerine koymuştu. Simitlerin kokusu, taze susamla karışmış sıcak bir bulut gibiydi. Tepeye çıkarken {name} yolda papatyalar topladı, çünkü hiçbir şeyi eli boş götürmek istemezdi.",
+  "\"Merhaba,\" dedi {name}. Dev bir an irkildi, sonra kendi kendine küçülmeye çalıştı. Ama olduğundan küçük görünemiyordu. \"Ben... ben kimseyi kırmak istemem,\" dedi yumuşak, çekingen bir sesle. \"Yalnızca burada oturuyorum.\" Sesi, uzak bir davul gibi yumuşak ve derindi.",
+  "{name} yaklaşıp yanına oturdu. \"Aç mısın?\" diye sordu ve bir simit uzattı. Simit devin elinde küçücük bir halka gibi kaldı. Dev onu tek lokmada yiyebilirdi ama yavaş yavaş, tadını çıkara çıkara çiğnedi. Dev, ellerinin çok büyük, simidin çok küçük olduğunu fark edince gülümsedi. Dev \"Çok teşekkür ederim\" dedi, sesi bir mağaranın yankısı gibi derindi.",
+  "\"Uzun zamandır kimse bana bir şey vermedi,\" dedi dev. Gözleri hafifçe parladı. \"Ben güzel hikâyeler bilirim ama dinleyen yok.\" {name} gülümsedi. \"Ben dinlerim.\" Kendi hikâyelerini yıllardır ağaçlara ve kuşlara anlatmıştı, onlar ise yalnızca dinlerdi.",
+  "Dev anlatmaya başladı. Bulutların nasıl yürüdüğünü, rüzgârın tepelerde ne şarkı söylediğini, yıldızların gece neden göz kırptığını anlattı. {name} başını devin koluna yasladı. {pet} de dizinin yanında kıvrılıp mırıldandı. Anlattıkça devin sesi kabarıyor, tepedeki yapraklar da onu dinliyormuş gibi hışırdıyordu. Güneş bir bulutun arkasına saklanınca bile hikâye sıcak kaldı.",
+  "Güneş batarken {name} bir fikir buldu. \"Yarın bütün köye anlatsana,\" dedi. \"Meydanda herkes dinler.\" Dev başını eğdi. \"Beni görünce ürkerlerse?\" {name} omuz silkti. \"Önce simit getiririz. Simidi sevmeyen yoktur.\" Dev bir süre düşündü, sonra yavaşça başını salladı. Koca yüzünde küçük, utangaç bir gülümseme belirdi.",
+  "Ertesi akşam köyün meydanında bir sofra kuruldu. Çaylar bardaklarda tüttü. Dev yavaşça, kapılara değmemeye dikkat ederek geldi ve oturdu. Önce herkes şaşırdı, sonra çocuklar yaklaştı, sonra büyükler. Çocuklar devin dizine oturup parmaklarını saymaya başladı. Hatta bir teyze, devin başına dikkatle küçük bir çiçek taktı.",
+  "Dev anlattı, anlattı. Gökyüzünde ay yükselince bütün meydan sessizdi, yalnızca onun derin, yumuşak sesi duyuluyordu. Artık yalnız değildi. Komşuları vardı ve her akşam bir sofra onu bekleyecekti. Tepede bir yıldız kaydı, dev gülümseyerek ona el salladı. Yıldızların altında sofranın etrafında herkes yan yana oturdu.",
+  "{name} eve dönerken esniyordu. Ay tepenin üstünde gülümsüyordu. Yatağında devin masalını bir daha, içinden mırıldandı. Battaniye sıcaktı, yastık yumuşaktı. {name} gözlerini kapadı ve uykuya daldı. Uyurken bile içinde devin hikâyeleri vardı. Bir yerlerde, tepenin yamacında, dev de şimdi sıcacık bir yataktaydı."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

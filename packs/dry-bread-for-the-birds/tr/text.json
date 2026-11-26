@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Kuru Ekmek",
+ "moral": "Ekmek israf edilmez; her kırıntının bir yeri vardır.",
+ "paragraphs": [
+  "Babaannenin mutfağı her zaman sıcak kokardı. O akşam masanın üstünde hasır bir sepet duruyordu. Sepetin içinde, birkaç gün önceden kalmış, kuruyup sertleşmiş ekmek parçaları vardı. Pencerenin dışında akşam kuşları son şarkılarını söylüyordu.",
+  "{name} sepete baktı. \"Babaanne, bunlar kurumuş,\" dedi. \"Çöpe atalım mı?\" Babaanne gözlüğünün üstünden baktı ve nazikçe gülümsedi. \"Ekmek çöpe gitmez yavrum. Ekmeğin her kırıntısında emek var. Gel, birlikte bir şey yapalım.\" {name} sepetteki ekmeklerin hepsine baktı ve bir daha hiçbirini çöpe atmayı düşünmedi.",
+  "Babaanne ekmekleri ılık sütün içine bıraktı. Ekmekler yavaş yavaş yumuşadı. Sonra biraz tereyağı, biraz şeker, bir tutam tarçın ekledi. Mutfak bir anda tatlı kokularla doldu. Tereyağı tavada hafifçe cızırdadı.",
+  "{name} tahta kaşıkla karıştırdı. {pet} de gelip masanın altına uzandı ve burnunu kaldırıp kokuyu içine çekti. Fırının içinde tatlı, yavaş yavaş altın rengine döndü. Fırının camında küçük turuncu ışıklar dans etti.",
+  "Pişince babaanne bir tabağı komşuya ayırdı. \"Paylaşılmayan tatlı, boğazda kalır,\" dedi. {name} tabağı iki eliyle, dikkatle taşıyıp komşunun kapısına götürdü. Komşu çok sevindi. Komşu kapıda \"Aman ne güzel kokuyor!\" diyerek ellerini çırptı.",
+  "Mutfağa dönünce pencerenin dışından cıvıltılar geldi. Birkaç serçe pervazda zıplıyordu. Babaanne sepette kalan en ufak kırıntıları {name|gen} avucuna döktü. \"Bunlar da onların.\" Dışarıda akşamın mavisi derinleşiyordu.",
+  "{name} pencereyi usulca açtı ve kırıntıları pervaza serpti. Serçeler birer birer geldi, gagaladı, kanatlarını silkeledi. Küçük kuşlar tok tok, mutlu mutlu zıpladı. Bir serçe daha cesaret edip pervazın en ucuna kondu.",
+  "Akşam yemeğinden sonra {name} tatlıdan bir kaşık daha aldı. Her şey paylaşılmış, hiçbir şey boşa gitmemişti. Ev sıcak, karnı tok, içi huzurluydu. Babaanne ona battaniyesini örttü. Karnı doymuş, kalbi dolmuştu.",
+  "Babaanne yatak odasına geldi ve saçlarını okşadı. \"Bir parça ekmek bile bir yolculuktur yavrum,\" dedi. \"Tarladan başlar, bir kuşun karnında biter. Biz de yolun ortasında ona yardım ederiz.\" {name} derin bir nefes aldı.",
+  "{name} yatağında uzanırken pencerenin dışında son bir serçe cıvıldadı. Yıldızlar parlıyordu. {name} esnedi, gözlerini kapattı ve yavaşça uykuya daldı."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

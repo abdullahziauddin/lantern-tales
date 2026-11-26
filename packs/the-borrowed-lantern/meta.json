@@ -1,0 +1,47 @@
+{
+ "formatVersion": 1,
+ "id": "the-borrowed-lantern",
+ "version": 1,
+ "title": {
+  "tr": "Ödünç Fener"
+ },
+ "moral": {
+  "tr": "Verilen söz, yağmurda da tutulur."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "neighbour"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 264
+ },
+ "narration": {
+  "tr": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 2
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 5
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

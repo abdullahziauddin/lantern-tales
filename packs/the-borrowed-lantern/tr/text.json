@@ -1,0 +1,19 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Ödünç Fener",
+ "moral": "Verilen söz, yağmurda da tutulur.",
+ "paragraphs": [
+  "Köyün yolu akşamları karanlık olurdu. Bir gün {name}, komşusu Mustafa Dede'den küçük, pirinç bir fener ödünç aldı. \"Yarın akşam geri getireceğim,\" dedi. \"Söz.\" Dede gülümsedi ve fenerin sapını ona uzattı. Fener küçük ve hafifti, camında minik bir yıldız resmi vardı.",
+  "Ertesi gün hava değişti. Gökyüzü gri bir battaniyeyle örtüldü. Öğleden sonra ince ince yağmur başladı. Çatıların üstünde tıp tıp, tıp tıp diye ses geldi. Yollar kayganlaştı. Bahçedeki kırmızı biberler yağmurda daha da parladı.",
+  "{name} fenere baktı. Fener masanın üstünde duruyordu. İçinden bir ses fısıldadı: \"Yağmur var. Yarın da götürebilirsin.\" Ama bir başka ses daha vardı ve o ses, \"Söz verdin,\" diyordu. {name} bir an pencereden dışarı baktı, sonra yine fenerin pirinç sapına dokundu.",
+  "{name} yağmurluğunu giydi. Feneri iki eliyle sıkıca tuttu. Yağmur damlaları çizmelerinin yanında küçük göletler yaptı. Hiç acele etmedi, dikkatle yürüdü. Fenerin içindeki mum minicik bir güneş gibiydi. Ayakları ıslandı ama yüreği ısındı.",
+  "Mustafa Dede'nin kapısına geldiğinde kapıyı hafifçe tıklattı. Dede şaşırdı. \"Bu yağmurda mı geldin?\" \"Söz vermiştim,\" dedi {name}. \"Fener de sizin gibi kuru kalsın istedim.\" Dede'nin gözleri şaşkınlıkla, sonra sevgiyle parladı.",
+  "Dede gülümseyerek {name|acc} içeri aldı. Odanın sobası ılıktı. {name|gen} ıslak çorapları sobanın yanına asıldı. Dede ona bir bardak ılık süt ve bal sürülmüş bir dilim ekmek getirdi. Sobanın içinde odunlar çıtır çıtır yandı.",
+  "\"Sözünü tutan çocuğa bir masal borcum var,\" dedi Dede. Ve tok, yavaş sesiyle anlatmaya başladı: Bir varmış, bir yokmuş, küçük bir fener bir köyün bütün gecelerini aydınlatırmış. Dede bir varmış, bir yokmuş derken sesi ormandaki bir şelale gibi akıcıydı.",
+  "Yağmur pencereye damla damla vuruyordu. Masalın ortasında {name|gen} gözleri ağırlaşmaya başladı. Dede ona kalın bir battaniye örttü. Fener sobanın yanında yumuşak ışığıyla parlıyordu. Dışarıda yağmur, içeride sıcaklık vardı.",
+  "Dede feneri raftaki yerine koydu. \"Bugün seni ödünç alan küçük bir dost buldun,\" dedi fenere gülerek. {name|gen} gözleri kapanırken fener hâlâ yanıyordu.",
+  "Gece, çatıda yağmur şarkısı çaldı. {name} sıcacık battaniyenin altında gülümsedi. Sözünü tutmuştu. Bunu bilmek, battaniyeden bile sıcaktı. Gözleri kapandı ve uykuya daldı. İyi geceler."
+ ],
+ "fallbacks": {}
+}

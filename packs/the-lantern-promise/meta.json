@@ -1,0 +1,47 @@
+{
+ "formatVersion": 1,
+ "id": "the-lantern-promise",
+ "version": 1,
+ "title": {
+  "en": "The Lantern Promise"
+ },
+ "moral": {
+  "en": "A promise is a small light you keep for someone else."
+ },
+ "ageBands": [
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "pet",
+  "firefly"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 231
+ },
+ "narration": {
+  "en": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

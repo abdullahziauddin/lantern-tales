@@ -1,0 +1,19 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Pencerenin Kedisi",
+ "moral": "Küçük bir iyilik, yeni bir dost getirir.",
+ "paragraphs": [
+  "Babaannenin evinin penceresinin dibine her akşam küçük bir gölge gelirdi. Bu, mahallenin gri çizgili sokak kedisiydi. Pencerenin altına oturur, bir süre aya bakar, sonra yavaşça giderdi. Sokağın ucunda bir fener yanıp sönerdi.",
+  "{name} bir akşam perdeyi aralayıp kediyi gördü. Kedi de ona baktı. Gözleri iki yeşil boncuk gibi parlıyordu. \"Babaanne, bu kedi kimin?\" diye sordu. Kedinin kulakları ileri doğru döndü, kuyruğu yere kıvrıldı.",
+  "\"Kimsenin,\" dedi babaanne gülerek, \"ama aslında herkesin. Bütün mahalle ona göz kulak olur. Sen de bir şey yapmak ister misin?\" {name} hemen başını salladı. Babaanne pencerenin kenarına oturup elini {name|gen} omzuna koydu.",
+  "{name} biraz düşündü. Mutfaktan küçük, derin bir kap aldı. İçini temiz suyla doldurdu. Sonra kabı dikkatle pencerenin altına, duvarın dibine bıraktı. Su ay ışığında parladı. Kabı yerleştirirken ellerini yavaş tuttu, ses çıkarmadı.",
+  "Kedi önce uzaktan baktı, kaba yaklaşmadı. {name} fısıldadı: \"Gel, bu senin için.\" Sonra geri çekilip sessizce bekledi. Kedinin acelesi yoktu, {name} de acele etmedi. Sokak çok sessizdi, yalnızca bir saat tik tak diye ötüyordu.",
+  "Bir süre sonra kedi yavaş yavaş yürüdü. Kabın başına geldi ve suyu içti. Dili küçük, pembe bir kaşık gibi hareket etti. İçtikçe kuyruğu yavaşça sallandı. {name} nefesini tuttu, sonra yavaşça bıraktı.",
+  "Sonra kedi başını kaldırıp {name|gen} penceresine baktı. Usulca mırladı. Bu, kedilerin \"teşekkür ederim\" demenin yoluydu. {name} de elini cama koydu, ona gülümsedi. Kedinin bıyıkları ay ışığında gümüş gibi parladı.",
+  "Ertesi akşam {name} kabı yine doldurdu. Kedi yine geldi. Sonra bir akşam daha. Bir gece kedi pencerenin altındaki ılık taşa kıvrılıp uyudu. Her akşam aynı saatte, aynı yerde buluştular.",
+  "Babaanne usulca yanına geldi. \"Gördün mü?\" dedi. \"Küçük bir kap su, büyük bir dostluk oldu.\" {name} babaannesine sarıldı. İkisi bir süre pencereden kediye baktı. Kedi uyuyordu, yıldızlar parlıyordu.",
+  "{name} yatağında kediyi düşündü. Pencerenin altında bir dost vardı artık. Bir damla suyla başlayan küçük bir dostluk. {name} gülümsedi, gözleri kapandı. İyi geceler, küçük kedi."
+ ],
+ "fallbacks": {}
+}

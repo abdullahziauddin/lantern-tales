@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Duvarın Üstündeki İncir",
+ "moral": "Paylaşılan incir daha tatlı olur.",
+ "paragraphs": [
+  "Akşam üstü hava serindi, sokak sessizdi. {name} bahçe duvarının dibine oturmuş, taşın ılıklığına sırtını dayamıştı. Duvarın öbür yanında, komşu Hatice Teyze'nin bahçesinde yaşlı, koca bir incir ağacı vardı. Bir arı çiçekten çiçeğe uçarak uykulu uykulu vızıldıyordu. Gökyüzü yavaş yavaş pembeye dönüyordu.",
+  "Ağacın dalları duvarın üstünden uzanmış, {name|gen} bahçesine doğru sarkıyordu. Dalların ucunda mor, tombul, tatlı kokulu incirler asılıydı. Yapraklar yeşil, küçük eller gibi hışırdıyordu. Havada ballı bir ekmek gibi tatlı bir koku vardı.",
+  "{name} bir incire doğru elini uzattı, sonra durdu ve elini geri çekti. \"Bu incirler bizim değil,\" diye mırıldandı. \"Ağaç onların bahçesinde büyümüş. Sormadan almak olmaz.\" Kendi eliyle koparsa bile içi rahat etmezdi.",
+  "Tam o sırada duvarın üstünden bir baş uzandı. Hatice Teyze elinde hasır bir sepetle bakıyordu. \"Aaa, dallar sana doğru sarkmış, değil mi? Kusura bakma yavrum, yaşlı ağaç ne yapsın, boy atmış.\" Sesi öyle yumuşaktı ki {name} hiç çekinmedi.",
+  "{name} içinden geçeni olduğu gibi söyledi: \"İncirlere dokunmadım teyze. Ama çok güzel kokuyorlar.\" Hatice Teyze gülümsedi. Gözlerinin kenarı küçük, sıcak çizgilerle doldu. {name} bir an yanaklarının kızardığını hissetti ama içi hafifledi. Doğruyu söylemek, sandığından kolaydı.",
+  "\"Doğru söyleyene incir olur,\" dedi. \"Hem dalları sizin tarafa da uzanıyorsa, incirlerin yarısı sizindir. Gel, kendin seç.\" Sepeti uzattı, {name} en yumuşak, en mor iki incirin üstüne parmağını koydu. İncirlerin kabuğu kadife gibiydi, içleri ballı ve kırmızıydı.",
+  "Sonra içeri koştu. Mutfaktan sıcak bir dilim ekmekle biraz beyaz peynir getirdi. \"Ben de size getirdim,\" dedi. İkisi duvarın iki yanında, yan yana oturup incir, ekmek ve peynirle karınlarını doyurdu. Hatice Teyze gülerek, \"Peynirle incir çok yakışır birbirine,\" dedi.",
+  "{pet} gelip {name|gen} dizine kıvrıldı ve gözlerini kıstı. Duvarın üstünde yapraklar hışırdadı. İncir de, ekmek de, peynir de tek başına yenenden çok daha tatlı gelmişti.",
+  "Hatice Teyze duvarın üstüne küçük bir tabure koyup oturdu. \"Duvar iki bahçeyi ayırır,\" dedi, \"ama dallar onları birleştirir.\" {name} gülümsedi. Ağzı incir doluydu, yüreği de.",
+  "Yıldızlar birer birer göründü. {name} esnedi ve battaniyesine sarındı. Dallar rüzgârla usulca sallandı, sanki iyi geceler diyordu. {name} gözlerini yumdu, derin bir nefes aldı ve tatlı tatlı uykuya daldı."
+ ],
+ "fallbacks": {
+  "pet": "küçük kedi"
+ }
+}

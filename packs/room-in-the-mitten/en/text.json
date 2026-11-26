@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "en",
+ "title": "Room in the Mitten",
+ "moral": "There is always a little room for one more.",
+ "paragraphs": [
+  "Snow was falling softly on the edge of the wood. {name} went out in a woolly hat and dropped one red mitten in the drift without noticing. Then {name} went home for tea. The snowflakes landed on {name}'s nose and melted.",
+  "A little mouse found the mitten that night. It was warm, with a hole in the thumb just the right size for a door. \"What a lovely house,\" she said, and she crept inside to sleep. It smelled of wool and wood smoke and a little of the child who had worn it.",
+  "Soon there was a tap at the door. It was a hedgehog, with frost on his prickles. \"May I come in?\" he asked. \"Of course,\" said the mouse. \"There is always room for one more.\" His breath made small white clouds.",
+  "A hare came next, with cold ears. \"May I come in?\" \"Of course,\" said the mouse and the hedgehog. And the mitten stretched, just a little, like a yawn. She looked at the hare's cold ears and made a little shuffle.",
+  "A fox came next, a quiet one with a bushy tail. He asked, \"May I come in?\" The mouse looked at the hedgehog, and the hedgehog looked at the hare. They all thought about it, slowly. Then the mouse said, \"Of course. You are cold too.\" The wood outside was white and hushed, and not a branch moved.",
+  "The mitten stretched again. It was getting crowded, but it was also getting very, very warm. Everyone shuffled and wriggled and tucked their toes in, until they fitted like peas in a pod. Somebody's whiskers tickled somebody else, and they all giggled very quietly.",
+  "In the morning, {name} came out with {pet} to look for the lost mitten. {pet} sniffed at it and went quite still, with ears pricked. A little round bump moved on the snow. The whole morning seemed to be holding its breath.",
+  "{name} knelt down very quietly. Four sleepy noses peeked out of the thumb. A mouse. A hedgehog. A hare. A fox. They all looked at {name} and no one was afraid, because the mitten felt safe. The fox's tail was curled neatly around his nose.",
+  "\"Keep it,\" whispered {name}, smiling. \"I have another pair at home.\" {name} patted the mitten, then backed away on tiptoe so that nobody would wake up. The snow sparkled like sugar.",
+  "That night {name} lay in bed and thought of the mitten out in the snow, full of warm breath. It was a small thing, but it made enough room for four friends. And with that thought, {name} fell asleep. Goodnight. Outside the window, snowflakes drifted down, slow as feathers."
+ ],
+ "fallbacks": {
+  "pet": "the little cat"
+ }
+}

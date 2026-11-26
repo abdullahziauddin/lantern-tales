@@ -1,0 +1,46 @@
+{
+ "formatVersion": 1,
+ "id": "the-thank-you-note",
+ "version": 1,
+ "title": {
+  "en": "The Thank-You Note"
+ },
+ "moral": {
+  "en": "Notice kindness, and say thank you."
+ },
+ "ageBands": [
+  "3-5"
+ ],
+ "characters": [
+  "child",
+  "elves"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 168
+ },
+ "narration": {
+  "en": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 8
+  }
+ ]
+}

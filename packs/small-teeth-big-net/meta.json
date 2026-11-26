@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "small-teeth-big-net",
+ "version": 1,
+ "title": {
+  "en": "Small Teeth and the Big Net"
+ },
+ "moral": {
+  "en": "No one is too small to help."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "mouse",
+  "lion"
+ ],
+ "alwaysFree": true,
+ "languages": [
+  "en"
+ ],
+ "durationSec": {
+  "en": 164
+ },
+ "narration": {
+  "en": "recorded"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 2
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 5
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 8
+  }
+ ]
+}

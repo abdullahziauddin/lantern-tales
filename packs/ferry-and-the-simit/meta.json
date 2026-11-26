@@ -1,0 +1,48 @@
+{
+ "formatVersion": 1,
+ "id": "ferry-and-the-simit",
+ "version": 1,
+ "title": {
+  "tr": "Vapurda Simit"
+ },
+ "moral": {
+  "tr": "Sırasını beklemek ve yer vermek, kalpleri ısıtır."
+ },
+ "ageBands": [
+  "3-5",
+  "6-8"
+ ],
+ "characters": [
+  "child",
+  "grandmother",
+  "simit-seller"
+ ],
+ "alwaysFree": false,
+ "languages": [
+  "tr"
+ ],
+ "durationSec": {
+  "tr": 212
+ },
+ "narration": {
+  "tr": "device"
+ },
+ "frames": [
+  {
+   "img": "img/01.webp",
+   "fromParagraph": 0
+  },
+  {
+   "img": "img/02.webp",
+   "fromParagraph": 3
+  },
+  {
+   "img": "img/03.webp",
+   "fromParagraph": 6
+  },
+  {
+   "img": "img/04.webp",
+   "fromParagraph": 9
+  }
+ ]
+}

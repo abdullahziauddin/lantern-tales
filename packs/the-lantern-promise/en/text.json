@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "en",
+ "title": "The Lantern Promise",
+ "moral": "A promise is a small light you keep for someone else.",
+ "paragraphs": [
+  "One summer evening, {name} sat by the garden gate, watching fireflies dance above the long grass. One of them landed on {name}'s knee. It glowed very faintly, like a tiny lamp that was nearly out. The air smelled of cut grass and warm stone.",
+  "\"Hello,\" said {name}. The firefly's light flickered. \"Hello,\" she said. \"I am lost. My friends flew away over the hill, and I cannot keep up. Will you carry me back to the old willow tree by the stream?\" Her voice was as thin as a thread of silk.",
+  "{name} looked at the sky. It was nearly dark, and the willow was a long walk away. \"Yes,\" said {name} at once. \"I promise.\" {pet} wagged a tail and trotted along behind. The firefly gave a tiny, grateful flash.",
+  "So off they went. {name} cupped both hands around the firefly, as gently as holding a feather. Her light shone through {name}'s fingers like a small golden window. The path was dark, but the firefly gave off just enough glow to see the next step.",
+  "Halfway there, they passed a house with a window open, and the smell of fresh bread drifted out. {name}'s tummy rumbled. \"Perhaps we could stop,\" said {name}. But the firefly's glow dimmed a little. The smell was golden and warm, like a hug.",
+  "\"I promised,\" {name} said, and walked on. A bit further on, there was a wide field with soft grass, and {pet} wanted to roll in it. {name} smiled. \"Later. We have a promise to keep.\" {pet} sighed, then trotted on. The field rippled in the dusk like a green sea.",
+  "At last, they came to the willow tree, which hung over the stream like a green curtain. In the branches, hundreds of little lights glowed. They blinked in welcome when the firefly flew up to join them. The water chuckled over the stones.",
+  "\"Thank you,\" she said, and lit up bright and strong. \"You kept your word even when it was a long way.\" {name} felt something warm and glowing in the middle of the chest, a bit like the firefly's light. Her voice was small and clear, like a bell far away.",
+  "All the fireflies did a slow dance over the stream, spinning and blinking. {name} and {pet} sat on the bank and watched. The water murmured, the willow swayed, and the night smelled of mint. A frog croaked an encouraging note. The air hummed with the tiniest music.",
+  "When the dance was over, {name} walked home slowly, with {pet} close by. {name} climbed into bed, still feeling that small golden light. It was the feeling of a promise kept, and it lasted all the way to sleep. Goodnight. The firefly's glow blinked once outside the window, as if to say goodnight."
+ ],
+ "fallbacks": {
+  "pet": "the little dog"
+ }
+}

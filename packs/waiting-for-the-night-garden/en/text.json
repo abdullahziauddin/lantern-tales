@@ -1,0 +1,21 @@
+{
+ "formatVersion": 1,
+ "lang": "en",
+ "title": "Waiting for the Night Garden",
+ "moral": "Good things grow slowly, and waiting is part of growing.",
+ "paragraphs": [
+  "{name} had a small flowerpot on the windowsill, and in the pot was a seed. It was a tiny, brown, ordinary seed, and {name} had planted it that very morning. It sat in the soil like a tiny, sleeping secret.",
+  "\"When will it grow?\" asked {name}. Grandfather, who was sitting nearby with a cup of tea, said, \"Not today, I think. Seeds like to take their time.\" {name} sighed a very big sigh. He chuckled into his tea.",
+  "At noon, {name} checked the pot. Nothing. In the afternoon, {name} checked again. Still nothing. {pet} came and sniffed at the soil, then shrugged and went back to sleep. The sun made a slow stripe across the floor.",
+  "\"Perhaps it needs a song,\" said {name}, and sang the seed a little tune. It was a very good song. But the soil stayed flat and brown, and the seed did not seem to mind. {pet} opened one eye and closed it again.",
+  "In the evening, {name} sat by the window in a blanket. The sky turned pink, then purple. \"Seeds are slow,\" {name} muttered. Grandfather smiled. \"Come, let us water it, and then we will do the waiting together.\" The kettle gave a long, gentle whistle in the kitchen.",
+  "They poured a spoonful of water, slow and careful. They put the pot where the moon would shine. Then Grandfather said, \"A seed does most of its work in the dark. You cannot see it, but it is busy.\" The water darkened the soil, and the room smelled of rain.",
+  "{name} looked at the pot for a long time. The garden outside was dim and silvery. Fireflies blinked. A frog sang once, then twice. The night was full of quiet, patient things. A moth tapped softly at the glass.",
+  "\"Maybe waiting is not nothing,\" said {name} softly. \"Maybe waiting is a kind of helping.\" Grandfather gave a small nod, and he looked pleased, but he did not say a word. The two of them sat there for a while, saying nothing, which was lovely.",
+  "{name} yawned. Grandfather carried {name} to bed, with {pet} following behind. Before the light went out, {name} looked back at the windowsill one last time, and wished the seed a good night. The house was warm and creaky and still.",
+  "Under the soil, very softly, the seed began to stretch. It was only the smallest crack, a thread of green, too tiny to see. And far above, {name} was dreaming of a garden. Goodnight. The window was open a crack, and the night air smelled of jasmine."
+ ],
+ "fallbacks": {
+  "pet": "the sleepy cat"
+ }
+}

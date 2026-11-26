@@ -1,0 +1,19 @@
+{
+ "formatVersion": 1,
+ "lang": "tr",
+ "title": "Vapurda Simit",
+ "moral": "Sırasını beklemek ve yer vermek, kalpleri ısıtır.",
+ "paragraphs": [
+  "Pazar sabahı {name}, babaannesiyle birlikte vapura bindi. Boğaz'da sabah güneşi dalgaların üstünde altın pullar gibi parlıyordu. Vapurun düdüğü uzun ve yumuşak öttü. Havada deniz, taze simit ve çay kokusu vardı. {name} bugünü bütün hafta boyunca sabırsızlıkla beklemişti.",
+  "Babaanne pencere kenarındaki bir koltuğa oturdu. {name} ise güvertede durdu. Rüzgâr saçlarını uçuruyordu. Karşıda yalılar, tepeler, küçük beyaz evler birer birer geçiyordu. Bir çocuk elini denize uzatıp dalgaları saymaya çalışıyordu. Yalılar suda pembe, sarı ve beyaz gölgeler çiziyordu.",
+  "Martılar vapurun peşinden uçuyordu. Kanatları açık, sakin sakin süzülüyorlardı. {name} onlara el salladı. Bir martı sanki karşılık verir gibi başını eğdi. Dalgalar hafifçe köpürüyor, vapurun yanında gümüş gibi parlıyordu. Martılar bağırmadan, sanki sır verir gibi alçak sesle öttü.",
+  "Derken vapurun içinden \"Sıcak simit, taze simit!\" sesi geldi. Simitçi omzunda tepsiyle yürüyordu. Bir sürü insan etrafında toplandı. {name} de oraya gidip sıraya girdi. Tepsinin üstünde susam taneleri güneşte pırıl pırıl parlıyordu. Kalabalığın arasında çay bardaklarının tıkırtısı duyuluyordu.",
+  "Önünde yaşlı bir amca vardı. Elinde bastonu, yüzünde sabırlı bir gülümseme. {name} acele etmedi. Amca bir an duraksayıp arkasına baktı. \"Sen mi bekliyorsun evladım? Önce sen al,\" dedi. {name} başını salladı. \"Siz önce geldiniz, buyurun.\" Sıra uzundu ama kimse sabırsızlanmıyordu. Sırasını beklemek, simidi daha lezzetli yapacak gibiydi. Amca \"Teşekkür ederim, çok kibarsın,\" dedi.",
+  "Amca simidini aldı, bir kırıntı yere düştü. Hemen bir martı gelip kırıntıyı kaptı. Amca güldü, {name} da güldü. Sonra sıra {name|gen} geldi. \"İki simit lütfen,\" dedi. \"Biri babaanneme.\" Güneşin ısısı sırtını ısıtıyordu. Susamlar dişlerinin arasında hafifçe çıtırdadı.",
+  "Simitçi iki susamlı simidi ılık bir kâğıda sardı. Kâğıdın altından hâlâ buhar çıkıyordu. {name} simitleri iki eliyle tutup babaannesinin yanına yürüdü. Yolda bir teyzenin ayakta durduğunu gördü. Yolda bir bebek gülümseyip ona el salladı. Teyze gözlerini ışıldatıp ona minnetle gülümsedi, torbasını dizlerinin üstüne koydu.",
+  "Teyzenin elinde ağır bir torba vardı. Babaannenin yanındaki boş koltuğu gösterdi {name}. \"Buyurun teyze, buraya oturun,\" dedi nazikçe. Teyze rahat bir nefes verdi. \"Ne kibar çocuksun,\" dedi gülümseyerek. Yanındaki martı da başını eğip güverteden onları izledi. Babaanne, torununun elini sıkıca tuttu ve gururla gülümsedi.",
+  "Üçü yan yana oturup sıcak simidi paylaştı. Vapur Boğaz'ın ortasından yumuşak yumuşak ilerledi. Dalgalar tekneyi usulca sallıyordu, tıpkı bir beşik gibi. Güneş yavaş yavaş yükseliyordu. Babaanne gözlerini yumup sessizce gülümsedi. Vapur köprünün altından geçerken üstlerinde hafif bir gölge dolaştı, sonra yine güneş çıktı. Herkes aynı anda başını kaldırıp gülümsedi. Su, altlarında yumuşak bir ses çıkarıyordu.",
+  "Akşam eve döndüklerinde {name} yatağına uzandı. Dalga sesi hâlâ kulaklarındaydı. Gözlerini yumdu. Rüyasında martılar, simitler ve yavaşça sallanan bir vapur vardı. Ve usulca uykuya daldı. Kulaklarında hâlâ vapur düdüğünün yumuşak sesi vardı. Pencerenin dışında bir vapur düdüğü uzaktan uzağa çaldı."
+ ],
+ "fallbacks": {}
+}
